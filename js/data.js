@@ -8,7 +8,7 @@ const DATA = {
   place: "Basée en France",
   email: "lpnagueudjambong@gmail.com",
   location: "Lille, France · Disponible en distanciel",
-  social: [["bi-linkedin","https://www.linkedin.com/in/lionel-nagueu-djambong-7a4a1715a","LinkedIn"],["bi-github","https://github.com/nagueuleo/","GitHub"],["bi-envelope","mailto:lpnagueudjambong@gmail.com","E-mail"]],
+  social: [["bi-linkedin","https://www.linkedin.com/in/lionel-nagueu-djambong-7a4a1715a","LinkedIn"],["bi-github","https://github.com/nagueuleo/","GitHub"],["bi-envelope","mailto:lpnagueudjambong@gmail.com","E-mail"],["bi-youtube","https://www.youtube.com/@lionelperinnagueudjambong677","Youtube"]],
   stats: [[2,"ans d’expérience","+"],[18,"projets réalisés","+"],[95,"fiabilité données","%"]],
   profile: ["Data Analyst avec 2 ans d’expérience en environnements variés (Energie, agriculture, Banque), Je conçois des pipelines de données fiables  via SQL, Snowflake, dbt, Power BI et Machine Learning.","Chaque pipeline que je construis, chaque modèle que j’entraîne, chaque dashboard que je livre a un seul objectif : créer de la valeur métier mesurable."],
   avail: "Disponible dès maintenant · Mobilité France entière",
