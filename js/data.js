@@ -15,29 +15,32 @@ const DATA = {
   tiles: ["Power BI · DAX","Python · Pandas","SQL · PL/SQL","Snowflake, Databricks","Machine Learning","DBT · ELT","BigQuery · GCP","Airflow · Airbyte","Docker · Git · CI/CD", "JIRA"],
   career: [
     {when:"Décembre 2025 – Juin 2026 · 7 mois · Hybride",role:"Data anlyst | Analytics engineer",org:"Crédit Agricole(Sofinco)",tag:"Banque / Finance",points:[
-      "Conception et structuration des métadonnées des modèles de données dbt afin d'automatiser leur documentation technique et de faciliter la compréhension des traitements.",
-      "Analyse des flux de données et des sources en amont des pipelines afin d'identifier les risques liés à la qualité, à la fiabilité et à la fraîcheur des données de production.",
-      "Conception de tableaux de bord Power BI et orchestration avec Apache Airflow d'un dispositif de monitoring des KPI.",
-      "Automatisation du suivi des indicateurs de performance, permettant de réduire de 70 % le temps d'analyse des équipes marketing."
+      "Développement et documentation de modèles de données analytiques avec dbt, en structurant les transformations et les tests de qualité.",
+      "Implémentation d'une solution de Data Observability avec Elementary, assurant la surveillance automatisée de la fraîcheur des données, la détection des anomalies et le contrôle de la qualité des modèles dbt.",
+      "Conception d'un dashboard Power BIdédié au monitoring des flux de données et au suivi des KPI de qualité, fiabilité et fraîcheur.",
+      "Orchestration des pipelines de monitoring avec Apache Airflow, automatisant l'exécution des contrôles et la mise à jour des indicateurs.",
+      "Réduction de 70 % du temps d'analyse des équipes marketing grâce à l'automatisation et à la centralisation du suivi des indicateurs."
       ]},
     {when:"Septembre 2023 – Août 2024 · 12 mois · Yaoundé",role:"Data anlyst | Analytics engineer",org:"Togettech",tag:"Energie",points:[
-      "Conception et développement d'un pipeline ELT complet sous Databricks pour collecter, transformer et structurer les données de consommation énergétique de 586 ménages.",
-      "Industrialisation du pipeline de reporting et optimisation des traitements de données, permettant de réduire de 35 % les délais de mise à disposition des données aux équipes métier.",
-      "Modélisation des données et production de jeux de données exploitables pour l'analyse des indicateurs de consommation énergétique.",
-      "Conception et déploiement de tableaux de bord interactifs avec Power BI Service pour assurer le suivi et l'analyse des indicateurs de consommation."
+      "Conception et développement de pipelines ELT avec Databricks pour le traitement des données énergétiques.",
+      "Modélisation et transformation des données avec dbt afin de produire des jeux de données fiables et exploitables.",
+      "Orchestration et automatisation des jobs avec Databricks Workflows, avec optimisation des traitements et réduction de 35 % des délais de mise à disposition des données.",
+      "Développement de tableaux de bord interactifs avec Power BI pour le suivi et l’analyse des indicateurs énergétiques."
     ]},
     {when:"Septembre 2022 – Septembre 2023 · 12 mois · Yaoundé",role:"Data Analyst",org:"Togettech",tag:"Agriculture / climat",points:[
-      "Développement d'un pipeline ETL en Python via API pour collecter, intégrer et traiter plus de 10 000 enregistrements de données climatiques et agricoles issus de 5 villes de l'Ouest Cameroun (ONACC).",
-      "Nettoyage, transformation, enrichissement et modélisation de données multi sources afin de garantir leur fiabilité et de permettre des analyses temporelles et géographiques.",
-      "Conception d'un tableau de bord interactif Power BI connecté à un modèle de données structuré pour analyser les tendances climatiques et agricoles et faciliter la prise de décision des acteurs du secteur agricole.",
+      "Extraction et collecte de données agricoles via des API avec Python.",
+      "Nettoyage, transformation et modélisation des données avec SQL, Databricks et dbt.",
+      "Réalisation d'analyses exploratoires (EDA) et calcul des indicateurs clés de performance (KPI) du secteur agricole.",
+      "Conception de tableaux de bord interactifs avec Power BI pour visualiser les indicateurs et suivre l'évolution des produits agricoles camerounais."
       ]}
   ],
   tools: [
-    {g:"BI & Reporting",items:["PowerBI","DAX","Power Query","Tableau","Excel","Data modeling", "Data warehousing","Data Quality"]},
-    {g:"SQL & Bases de données",items:["SQL","NoSQL","PostgreSQL","Snowflake", "Databricks", "MongoDB","MySQL"]},
-    {g:"Langages de programmation",items:["Python","Spark","Pandas","R"]},
-    {g:"Data Engineering",items:["Airbyte","Airflow","BigQuery","GCP","dbt","Git","GitHub","CI/CD"]},
-    {g:"Outils & methodes",items:["Docker","Jira","Machine Learning","Scrum", "Knime Analytics"]}
+    {g:"Business Intelligence & Reporting",items:["PowerBI","DAX","Power Query","Tableau","Excel","conception de tableaux de bord et visualisation des données."]},
+    {g:"Business Analysis & Data Management ",items:["Analyse des besoins métier","définition de KPI","analyse des processus","Data quality", "modélisation des données", "reporting et aide à la décision"]},
+    {g:"Analyse & Manipulation des données ",items:["Python","SQL","analyse exploratoire (EDA)","extraction et transformation des données"]},
+    {g:"Automatisation & Orchestration",items:["Apache Airflow","Databricks Workflows","Automatisation des traitements et contrôles de qualité"]},
+    {g:"Data Transformation & Architecture ",items:["dbt","Databricks","Talend open studio","Snowflake", "modélisation dimensionnelle (Kimball)", "pipelines ELT"]},
+    {g:"Outils & Méthodologies",items:["Git","Github","Gitlab","Jira", "Machine Learning", "Agilité"]}
   ],
   education: [
     {t:"Expert en Architecture des Système informatique: Big Data et IA",org:"ECOLE-IT",y:"2024-2026"},
