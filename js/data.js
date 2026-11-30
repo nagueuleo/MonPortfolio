@@ -9,7 +9,7 @@ const DATA = {
   email: "lpnagueudjambong@gmail.com",
   location: "Lille, France · Disponible en distanciel",
   social: [["bi-linkedin","https://www.linkedin.com/in/lionel-nagueu-djambong-7a4a1715a","LinkedIn"],["bi-github","https://github.com/nagueuleo/","GitHub"],["bi-envelope","mailto:lpnagueudjambong@gmail.com","E-mail"],["bi-youtube","https://www.youtube.com/@lionelperinnagueudjambong677/videos","Youtube"]],
-  stats: [[2,"ans d’expérience","+"],[18,"projets réalisés","+"],[95,"fiabilité données","%"]],
+  stats: [[2,"ans d’expérience","+"],[18,"projets réalisés","+"],[70,"Réductions de temps d'analyse","%"]],
   profile: ["Data Analyst avec 2 ans d’expérience en environnements variés (Energie, agriculture, Banque), Je conçois des pipelines de données fiables  via SQL, Snowflake, dbt, Power BI et Machine Learning.","Chaque pipeline que je construis, chaque modèle que j’entraîne, chaque dashboard que je livre a un seul objectif : créer de la valeur métier mesurable."],
   avail: "Disponible dès maintenant · Mobilité France, Europe, Afrique et Amérique",
   tiles: ["Power BI · DAX","Python · Pandas","SQL · PL/SQL","Snowflake, Databricks","Machine Learning","DBT · ELT","BigQuery · GCP","Airflow · Airbyte","Docker · Git · CI/CD", "JIRA"],
@@ -40,8 +40,8 @@ const DATA = {
     {g:"Outils & methodes",items:["Docker","Jira","Machine Learning","Scrum", "Knime Analytics"]}
   ],
   education: [
-    {t:"Master Data & Intelligence Artificielle",org:"ECOLE-IT",y:"2024-2026"},
-    {t:"Master 2 Data Science",org:"Université de Yaoundé I",y:"2020-2022"},
+    {t:"Expert en Architecture des Système informatique: Big Data et IA",org:"ECOLE-IT",y:"2024-2026"},
+    {t:"Master 2 Informatique fondamentale",org:"Université de Yaoundé I",y:"2020-2022"},
   ],
   certs: [
     {t:"Apprendre l'analyse des données",org:"LinkedIn Learning",y:"2026",logo:"linkedin",done:true},
@@ -52,7 +52,7 @@ const DATA = {
     {t:"SQL Associate",org:"SimpliLearn",y:"2025",logo:"simplilearn",done:true},
     {t:"dbt Fundamentals",org:"dbt labs",y:"2026",logo:"dbt",done:true},
   ],
-  cv: "assets/CV_Lionel_Nagueu_Data_Analyst.pdf", // remplacez par votre CV
+  cv: "assets/CV_Lionel_Nagueu_Data_France.pdf", // remplacez par votre CV
   filters: ["Tous","PowerBI","DBT","Machine Learning"],
   /* img: "assets/img/projets/nom.png" (capture), live / video / github : liens */
   projects: [
